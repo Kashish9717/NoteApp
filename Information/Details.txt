@@ -1,0 +1,13 @@
+=> Install : reactdom
+
+=>Main.jsx
+
+=> Components
+ 1.Navbar: title + dark mode => 
+           -> useState se mobile menu toggle control hoga
+           -> links ko flex layout
+           ->
+ 2.NoteForm : Add new Note
+ 3.SearchBar : Search notes
+ 4.NoteList : Show all notes
+ 5.NoteCard : Single note UI
